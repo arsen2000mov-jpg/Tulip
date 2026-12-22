@@ -23,3 +23,19 @@
   ],
   "description": "Rally App For Real Life"
 }
+{
+  "name": "TULIP",
+  "short_name": "TULIP",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b193c",
+  "theme_color": "#0b193c",
+  "icons": [
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
